@@ -82,11 +82,14 @@ ssh bandit0@bandit.labs.overthewire.org -p 2220
 
 - bandit0 is the username and we also have the hostname which is bandit.labs.overthewire.org and then the port 2220 we have to use -p to connect to a port
 
-onece we enter it asks for password for bandit 0 which we already know is bandit0
+once we enter it asks for password for bandit 0 which we already know is bandit0
+
 
 
 <img width="676" height="267" alt="kaiju0" src="https://github.com/user-attachments/assets/2a6e5099-2ee3-4e14-acc5-a824e0ce5cbc" />
 
 
-You can see in the image that we use the command `ls -la` to view the files in this level and then we see readme with is a text file and we use `cat readme` command to open it and we get the password for next level whihc is this `{ }`.
+
+
+You can see in the image that we use the command `ls -la` to view the files in this level and then we see readme with is a text file and we use `cat readme` command to open it and we get the password for next level whihc is this `{6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR }`.
 

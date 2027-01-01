@@ -13,7 +13,8 @@ This section covers essential Linux concepts, command-line tools, file system na
 
 | Levels | Topics |
 |---|---|
-
+| 0 | linux CLI (ls & cat) & SSH basics |
+| 1 | linux filepath & special filenames |
 
 #Learning Resources 
 https://overthewire.org/wargames/bandit/
